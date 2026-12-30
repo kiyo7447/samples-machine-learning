@@ -1,44 +1,41 @@
----
+# 機械学習のサンプル集
 
+Azure Machine Learningのチュートリアルと、Google Colaboratoryで使うPython入門のノートブックです。
 
----
+## 構成
 
-<h1 id="いろいろなサンプル集">いろいろなサンプル集</h1>
-<h2 id="azure-machine-learning">Azure Machine Learning</h2>
-<p>Azure Machine Learningのソースです。</p>
-<ul>
-<li>TODO
-<ul>
-<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled=""> MarkDownを日本語化する。</li>
-</ul>
-</li>
-</ul>
-<h2 id="google-claboratory">Google Claboratory</h2>
-<p>使用する場合は、Google Driveにアップして使用します。</p>
-<ul>
-<li>TODO</li>
-<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled=""> 見直し</li>
-<li>[ ]</li>
-</ul>
-<h2 id="今後のサンプルの予定について">今後のサンプルの予定について</h2>
-<ul>
-<li>回帰</li>
-<li>分類</li>
-<li>教師なし学習</li>
-<li>自然言語処理（形態要素解析、ネガボジ、ベクトル化）</li>
-<li>画像認識（深層学習）</li>
-<li>強化学習（迷路）</li>
-<li>敵対的生成ネットワーク（GAN）</li>
-<li>物体検出（SSD、YOLO）</li>
-<li>言語処理（BEAT）</li>
-</ul>
-<h3 id="予測">予測</h3>
-<ul>
-<li>ARIMA、Prophet、ForecastTCN、</li>
-<li></li>
-</ul>
-<h2 id="自動特徴量化">自動特徴量化</h2>
-<h2 id="自動モデルとレージング">自動モデルとレージング</h2>
-<h2 id="自動ハイパーパラメータ調整">自動ハイパーパラメータ調整</h2>
-<h2 id="データドリフト検出">データドリフト検出</h2>
+### Azure Machine Learning
 
+[`AzureMachineLearningTutorials/`](./AzureMachineLearningTutorials) は、Microsoftのチュートリアルのノートブックです（英語）。
+
+| フォルダー | 内容 |
+|---|---|
+| [`create-first-ml-experiment`](./AzureMachineLearningTutorials/create-first-ml-experiment) | 糖尿病のデータを使った回帰（Ridge回帰）で、学習の記録とモデルの取得を試す |
+| [`image-classification-mnist-data`](./AzureMachineLearningTutorials/image-classification-mnist-data) | 手書き数字（MNIST）の画像分類。学習、Azure Container Instancesへの配置、暗号化したままの推論の3部構成 |
+| [`regression-automl-nyc-taxi-data`](./AzureMachineLearningTutorials/regression-automl-nyc-taxi-data) | 自動機械学習（AutoML）で、ニューヨークのタクシー料金を予測する |
+| [`machine-learning-pipelines-advanced`](./AzureMachineLearningTutorials/machine-learning-pipelines-advanced) | パイプラインを使って、画像をまとめて分類する |
+
+各フォルダーの `.yml` に、必要なPythonのパッケージが書かれています。
+
+### Google Colaboratory
+
+| ファイル | 内容 |
+|---|---|
+| [`2-1_python_and_colab.ipynb`](./GoogleColaboratory/2-1_python_and_colab.ipynb) | Colaboratoryの使い方と、データ分析に使うPythonの基礎（日本語） |
+
+## 使い方
+
+- **Azure Machine Learning:** Azureのサブスクリプションとワークスペースが必要です。ワークスペースのノートブック環境にフォルダーごとアップロードし、ノートブックを上から順に実行します。
+- **Google Colaboratory:** ノートブックをGoogle ドライブにアップロードし、Colaboratoryで開きます。
+
+## 注意
+
+- 2020年ごろに作られたもので、Azure MLの旧版のSDK（v1、`azureml-sdk`）とPython 3.6を使っています。現在の環境では、そのまま動かない可能性があります。
+- コンピューティングやデプロイしたサービスには、Azureの料金がかかります。使い終わったら、ノートブックの最後にある手順で削除してください。
+
+## 今後追加したいもの
+
+- 分類、教師なし学習、強化学習
+- 自然言語処理（形態素解析、感情分析、BERT）
+- 画像認識、物体検出（SSD、YOLO）、敵対的生成ネットワーク（GAN）
+- 時系列の予測（ARIMA、Prophet、ForecastTCN）
